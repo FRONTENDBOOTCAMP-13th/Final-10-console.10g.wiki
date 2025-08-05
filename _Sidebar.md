@@ -5,8 +5,6 @@
   - [[🛠 기술 스택|🛠-기술-스택]]
   - [[📅 개발 일정|📅-개발-일정]]
 
----
-
 <details>
 <summary>📂 참고 자료</summary>
 <div markdown="1">
@@ -17,8 +15,6 @@
 
 </div>
 </details>
-
----
 
 <details>
 <summary>🐱 개발 자료</summary>
