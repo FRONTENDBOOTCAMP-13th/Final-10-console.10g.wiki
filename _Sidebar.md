@@ -16,3 +16,31 @@
 - [[🎨 피그마|🎨 피그마]]
 - [[📂 프로젝트 구조|📂 프로젝트 구조]]
 
+## 🔥 주간 스프린트
+<details>
+<summary>📝 1주차 스프린트</summary>
+<div markdown="1">
+[[🧾 WEEK 1 데일리스크럼|🧾-WEEK-1-데일리스크럼]]
+</div>
+</details>
+
+<details>
+<summary>📝 2주차 스프린트</summary>
+<div markdown="1">
+[[🧾 WEEK 2 데일리스크럼|🧾-WEEK-2-데일리스크럼]]
+</div>
+</details>
+
+<details>
+<summary>📝 3주차 스프린트</summary>
+<div markdown="1">
+[[🧾 WEEK 3 데일리스크럼|🧾-WEEK-3-데일리스크럼]]
+</div>
+</details>
+
+<details>
+<summary>📝 4주차 스프린트</summary>
+<div markdown="1">
+[[🧾 WEEK 4 데일리스크럼|🧾-WEEK-4-데일리스크럼]]
+</div>
+</details>
