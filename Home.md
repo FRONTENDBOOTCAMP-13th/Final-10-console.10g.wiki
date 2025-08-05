@@ -15,45 +15,22 @@
 | <p align="center"><img src="https://avatars.githubusercontent.com/YouVin" width="240"/><br>**황유빈**<br>**PM (Project Manager)**<br>*일정·기획·커뮤니케이션 총괄*<br>[GitHub](https://github.com/yubin)</p> | <p align="center"><img src="https://avatars.githubusercontent.com/SJ-1011" width="240"/><br>**이선진**<br>**PL (Project Leader)**<br>*개발 리딩 · 기술 방향 설정 · 코드 품질 관리*<br>[GitHub](https://github.com/SJ-1011)</p> | <p align="center"><img src="https://avatars.githubusercontent.com/noognoog" width="240"/><br>**엄현욱**<br>**데이터 엔지니어**<br>*데이터 설계 · 분석 · 성능 최적화*<br>[GitHub](https://github.com/noognoog)</p> | <p align="center"><img src="https://avatars.githubusercontent.com/yebin-jeong" width="240"/><br>**정예빈**<br>**디자이너 (UI/UX)**<br>*사용자 경험과 비주얼 디자인 담당*<br>[GitHub](https://github.com/yebin-jeong)</p> |
 |:---:|:---:|:---:|:---:|
 
-
----
-
-## 🔥 주요 기능
-- 🛍️ **상품 조회 & 장바구니 관리**  
-- 💳 **결제 페이지** – 서버/클라이언트 컴포넌트 분리 설계  
-- 📱 **반응형 UI** – 모바일/데스크탑 모두 지원  
-- 🌐 **API 연동** – 실시간 데이터 반영 및 Optimistic UI 적용  
-
 ---
 
 ## 🛠️ 기술 스택
 
-| <p align="center"><b>프론트엔드</b><br><br>![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Zustand](https://img.shields.io/badge/Zustand-181717?logo=react&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)<br><br>----------------------------------------</p> |
-|:---:|
+<div align="center">
 
-| <p align="center"><b>백엔드</b><br><br>![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white)<br><br>----------------------------------------</p> |
-|:---:|
+| 구분 | 사용 기술 |
+|------|-----------|
+| **프론트엔드** | <div align="center">![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Zustand](https://img.shields.io/badge/Zustand-000000?style=for-the-badge&logo=react&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)</div> |
+| **백엔드** | <div align="center">![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)</div> |
+| **데이터** | <div align="center">![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)</div> |
+| **배포 / 기타** | <div align="center">![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Koyeb](https://img.shields.io/badge/Koyeb-121212?style=for-the-badge&logo=koyeb&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)</div> |
 
-| <p align="center"><b>데이터</b><br><br>![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?logo=cloudinary&logoColor=white)<br><br>----------------------------------------</p> |
-|:---:|
-
-| <p align="center"><b>배포 / 기타</b><br><br>![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white) ![Koyeb](https://img.shields.io/badge/Koyeb-121212?logo=koyeb&logoColor=white)<br><br>----------------------------------------</p> |
-|:---:|
+</div>
 
 
----
-
-## 🎯 목표
-- 사용자 친화적 UI 제공  
-- 성능 최적화(SSR + CSR 전략 혼합)  
-- 유지보수 쉬운 구조 설계  
 
 ---
 
-### 📌 더 알아보기
-- [📝 Getting Started](./Getting-Started)  
-- [⚙️ 기능 설명](./Features)  
-- [📄 API 문서](./API)  
-
----
-💡 **지금 바로 도토리섬 위키를 탐험해보세요!**
