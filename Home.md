@@ -10,6 +10,13 @@
 
 ---
 
+## 👥 팀원 소개
+
+| <p align="center"><img src="https://avatars.githubusercontent.com/YouVin" width="240"/><br>**황유빈**<br>🖥️ 프론트엔드 개발자<br><sub>✨ "도전은 멈추지 않는다"</sub><br>[🔗 GitHub](https://github.com/yubin)</p> | <p align="center"><img src="https://avatars.githubusercontent.com/noognoog" width="240"/><br>**엄현욱**<br>⚙️ 백엔드 개발자<br><sub>🚀 "코드는 나의 무기"</sub><br>[🔗 GitHub](https://github.com/haeun)</p> | <p align="center"><img src="https://avatars.githubusercontent.com/yebin-jeong" width="240"/><br>**정예빈**<br>🎨 디자이너<br><sub>🌈 "감각은 디테일에서"</sub><br>[🔗 GitHub](https://github.com/yesle)</p> | <p align="center"><img src="https://avatars.githubusercontent.com/SJ-1011" width="240"/><br>**이선진**<br>🧭 PM<br><sub>📌 "모든 길은 프로젝트로 통한다"</sub><br>[🔗 GitHub](https://github.com/minjun)</p> |
+|:---:|:---:|:---:|:---:|
+
+---
+
 ## 🔥 주요 기능
 - 🛍️ **상품 조회 & 장바구니 관리**  
 - 💳 **결제 페이지** – 서버/클라이언트 컴포넌트 분리 설계  
