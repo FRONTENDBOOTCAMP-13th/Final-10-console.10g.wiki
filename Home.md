@@ -28,11 +28,18 @@
 
 ## 🛠️ 기술 스택
 
-| <p align="center"><b>프론트엔드</b><br><br>![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=white) <br> ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Zustand](https://img.shields.io/badge/Zustand-181717?logo=react&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)</p> | <p align="center"><b>백엔드</b><br><br>![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white) <br> ![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white)</p> |
-|:---:|:---:|
+| <p align="center"><b>프론트엔드</b><br><br>![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Zustand](https://img.shields.io/badge/Zustand-181717?logo=react&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)<br><br>----------------------------------------</p> |
+|:---:|
 
-| <p align="center"><b>데이터</b><br><br>![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?logo=cloudinary&logoColor=white)</p> | <p align="center"><b>배포 / 기타</b><br><br>![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white) ![Koyeb](https://img.shields.io/badge/Koyeb-121212?logo=koyeb&logoColor=white)</p> |
-|:---:|:---:|
+| <p align="center"><b>백엔드</b><br><br>![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white)<br><br>----------------------------------------</p> |
+|:---:|
+
+| <p align="center"><b>데이터</b><br><br>![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?logo=cloudinary&logoColor=white)<br><br>----------------------------------------</p> |
+|:---:|
+
+| <p align="center"><b>배포 / 기타</b><br><br>![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white) ![Koyeb](https://img.shields.io/badge/Koyeb-121212?logo=koyeb&logoColor=white)<br><br>----------------------------------------</p> |
+|:---:|
+
 
 ---
 
