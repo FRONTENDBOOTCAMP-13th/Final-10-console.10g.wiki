@@ -4,6 +4,8 @@
   <img width="100%" height="480" alt="Image" src="https://github.com/user-attachments/assets/1dcef85d-ecd6-4c7b-aa8e-5e819dbd4ac9" />
 </p>
 
+---
+
 ## ✨ 도토리섬은 어떤 사이트인가요?
 도토리섬은 **소품샵 컨셉의 웹 서비스**로,  
 귀여운 도토리 캐릭터와 함께 **사용자가 즐겁게 쇼핑할 수 있는 경험**을 제공합니다.
