@@ -9,7 +9,8 @@
 - [[📒 컨벤션|📒-컨벤션]]
 - [[🛠 구현 기능|🛠-구현-기능]]
 - [[🗺 페이지 플로우|🗺 페이지 플로우]]
-- [[⚙ 환경 구성|⚙-환경-구성]]
+- [[🗄️ ERD (Database Schema)|🗄️ ERD (Database Schema)]]
+
 
 ## 🐱 개발 자료
 - [[🔧 Optimistic UI 정리|🔧-Optimistic-UI-정리]]
