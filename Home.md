@@ -46,4 +46,26 @@
 </div>
 
 ---
+## 🚀 배포
 
+### 🌍 배포 정보
+- **배포 주소**: [🔗 Vercel 배포 링크](https://dotori-island.vercel.app/)  
+- **배포 도구**: Vercel  
+- **백엔드 서버**: Koyeb  
+- **프론트엔드**: Next.js 14  
+- **이미지 호스팅**: Cloudinary  
+
+### 🖥️ 사용 방법
+1. 브라우저에서 [배포 URL](https://dotori-island.vercel.app/) 접속  
+2. 일반 유저 계정 및 관리자 계정 로그인 가능  
+3. 관리자 전용 기능은 **`admin@market.com`** 계정으로 확인 가능  
+
+### 🔧 로컬 실행
+```bash
+git clone https://github.com/FRONTENDBOOTCAMP-13th/Final-10-console.10g.git
+cd Final-10-console.10g
+npm install
+npm run dev
+```
+
+---
