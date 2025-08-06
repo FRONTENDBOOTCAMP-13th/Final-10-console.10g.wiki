@@ -46,3 +46,10 @@
 [[WEEK 4 데일리스크럼|🧾-WEEK-4-데일리스크럼]]
 </div>
 </details>
+
+<details>
+<summary>📝 5주차 스프린트</summary>
+<div markdown="1">
+[[WEEK 5 데일리스크럼|🧾-WEEK-5-데일리스크럼]]
+</div>
+</details>
