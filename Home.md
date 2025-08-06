@@ -1,7 +1,7 @@
 # 도토리섬 
 
 <p align="center">
- <img width="100%" height="480" alt="1754379025628" src="https://github.com/user-attachments/assets/2a1a793c-6fec-4001-b6d6-5f2288917112" />
+ <img width="600" height="300" alt="1754379025628" src="https://github.com/user-attachments/assets/2a1a793c-6fec-4001-b6d6-5f2288917112" />
 </p>
 
 
